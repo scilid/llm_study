@@ -23,5 +23,5 @@ docker-compose.yml
 *.log
 
 # 其他
-*.md
-.gitignore
+*.log
+!README.md
