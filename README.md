@@ -18,7 +18,7 @@
 pip install -r requirements.txt
 ```
 
-2. 配置环境变量（PowerShell）
+2.配置环境变量（PowerShell）
 
 ```powershell
 $env:DASHSCOPE_API_KEY="你的DashScope密钥"
@@ -31,7 +31,7 @@ $env:DASHSCOPE_API_KEY="你的DashScope密钥"
 ## 运行
 
 ```powershell
-python .\fstagent.py
+python .\l4.py
 ```
 
 看到“模型回复:”即表示成功。
