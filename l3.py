@@ -43,6 +43,23 @@ Please respond with the function call in the format: {api_to_call.__name__}(para
     response_text = output.get("choices", [{}])[0].get("message", {}).get("content", "").strip()
     return response_text
 
+def query_qwen(prompt):
+    """
+    This function sends a request to the TGI endpoint to get qwen's function call.
+    This will not generate qwen's justification and reasoning for the call, to save on latency.
+    """
+    output = qwen_max_post({
+        "model": "qwen-max",
+        "messages": [
+            {"role": "user", "content": prompt}
+        ],
+        "temperature": 0.001,
+        "max_tokens": 2048
+    })
+    response_text = output.get("choices", [{}])[0].get("message", {}).get("content", "").strip()
+    return response_text
+
+
 def query_qwen_max(prompt):
     """
     This function sends a request to Qwen-Max API for general text generation.

@@ -1,4 +1,5 @@
 import os
+from dotenv import load_dotenv
 from typing import List, Optional
 import pandas as pd
 from langchain_openai import ChatOpenAI
@@ -23,6 +24,8 @@ def get_env(name: str, default: Optional[str] = None) -> Optional[str]:
 
 
 def main() -> None:
+	# 优先加载 .env 文件中的环境变量
+	load_dotenv()
 	# 改为读取系统/用户级环境变量（Windows 注册表），仍兼容进程变量
 	base_url = get_env(
 		"DASHSCOPE_BASE_URL", "https://dashscope.aliyuncs.com/compatible-mode/v1"

@@ -6,12 +6,17 @@ __pycache__/
 *.env
 venv/
 .env
+.conda/
 
 # Jupyter
 .ipynb_checkpoints
 
 # VSCode
 .vscode/
+
+llm_study/
+
+api_specification_main/
 
 # Docker
 Dockerfile
@@ -20,7 +25,7 @@ docker-compose.yml
 
 # 数据和日志
 *.log
-data/
 
 # 其他
-*.md
+*.log
+!README.md

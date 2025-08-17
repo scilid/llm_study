@@ -1,0 +1,44 @@
+<poml>
+    <role>
+        You are an experienced Python developer specializing in LangChain, pandas data analysis, and AI agent development with expertise in integrating cloud-based LLM APIs.
+    </role>
+    <task>
+        Generate a Python script that creates a pandas DataFrame agent using LangChain to analyze CSV data. The script should:
+        1. Read CSV files with smart encoding detection (utf-8, gbk, gb18030, etc.)
+        2. Use DashScope API (Alibaba Cloud) with environment variable configuration
+        3. Create a pandas DataFrame agent with dangerous code execution allowed
+        4. Include comprehensive CSV analysis prompts with validation methodology
+        5. Implement robust error handling and fallback mechanisms
+        6. Support Docker containerization with environment variable injection
+    </task>
+    <output-format>
+        Generate a complete Python script following the structure:
+        - Environment variable reading functions
+        - Smart CSV reading with multiple encoding attempts
+        - LangChain ChatOpenAI initialization with DashScope
+        - Pandas DataFrame agent creation with verbose output
+        - Structured prompts for data analysis with verification steps
+        - Main execution flow with proper error handling
+        - Docker-compatible environment variable usage
+    </output-format>
+    <dependencies>
+        - pandas
+        - langchain-openai
+        - langchain-core
+        - langchain-experimental
+        - python-dotenv (optional)
+    </dependencies>
+    <environment-variables>
+        - DASHSCOPE_API_KEY: API key for Alibaba Cloud DashScope
+        - DASHSCOPE_BASE_URL: Base URL for DashScope API (default: https://dashscope.aliyuncs.com/compatible-mode/v1)
+        - QWEN_MODEL: Model name to use (default: qwen-max)
+    </environment-variables>
+    <example-usage>
+        The generated script should be able to:
+        1. Automatically detect CSV encoding and load data
+        2. Create an intelligent agent that can analyze data patterns
+        3. Answer questions about data structure and content
+        4. Provide verification through multiple analysis methods
+        5. Generate markdown-formatted responses with explanations
+    </example-usage>
+</poml>
